@@ -1,4 +1,5 @@
 ### **🧲 Pull Request & Commit Message 규칙**
+* Pull Request 전, 자신이 fork한 저장소의 커밋을 원격 저장소의 최신 커밋으로 fetch & merge 한 이후에 진행 부탁드립니다.
 
 * Pull Request를 하는 방법은 [여기](https://chanhuiseok.github.io/posts/git-3/)를 참고해 주세요!
   * fork한 저장소에서 remote 설정 및 branch를 새로 생성한 뒤 코드 수정을 하는 부분에서는 ...
